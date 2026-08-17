@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Muhammad Hassan — E-commerce Specialist &amp; Shopify Expert</title>
+<meta name="description" content="Muhammad Hassan builds e-commerce brands that sell — Shopify stores, winning products, conversion-focused design and marketing systems." />
+<meta name="theme-color" content="#0a0d13" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="./assets/css/style.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2224%22 fill=%22%230a0d13%22/><text x=%2250%22 y=%2264%22 font-family=%22Georgia%22 font-size=%2244%22 fill=%22%23c98a4b%22 text-anchor=%22middle%22>MH</text></svg>">
+</head>
+<body>
+
+<div class="bg-orbs" aria-hidden="true">
+  <span class="bg-orb bg-orb--copper" data-orb="0.03"></span>
+  <span class="bg-orb bg-orb--teal" data-orb="0.05"></span>
+  <span class="bg-orb bg-orb--ice" data-orb="0.02"></span>
+</div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<!-- Loader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <span class="loader-mark">MH</span>
+  <span class="loader-bar"><span class="loader-fill"></span></span>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <a href="#home" class="nav-logo" aria-label="Muhammad Hassan — home">
+      <span class="logo-mark">MH</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" data-nav>Home</a>
+      <a href="#about" data-nav>About</a>
+      <a href="#services" data-nav>Services</a>
+      <a href="#work" data-nav>Work</a>
+      <a href="#process" data-nav>Process</a>
+      <a href="#skills" data-nav>Skills</a>
+      <a href="#contact" data-nav>Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-ghost nav-cta">Let's Work Together</a>
+    <button class="nav-burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="hero-name reveal-up">Muhammad Hassan</p>
+        <p class="eyebrow reveal-up"><span class="eyebrow-dot"></span>E-COMMERCE SPECIALIST</p>
+        <h1 class="hero-title reveal-up" data-delay="1">
+          I Build E-commerce<br>Brands That <em>Sell.</em>
+        </h1>
+        <p class="hero-desc reveal-up" data-delay="2">
+          Shopify stores, winning products, conversion-focused design and marketing
+          systems — everything you need to turn an idea into a growing online business.
+        </p>
+        <div class="hero-actions reveal-up" data-delay="3">
+          <a href="#contact" class="btn btn-primary magnetic"><span>Start a Project</span></a>
+          <a href="#work" class="btn btn-outline magnetic"><span>Explore My Work</span></a>
+        </div>
+        <div class="hero-trust reveal-up" data-delay="4">
+          <div class="trust-item"><strong>Shopify</strong><span>Partner-grade builds</span></div>
+          <div class="trust-item"><strong>Meta · TikTok · Google</strong><span>Full-funnel ads</span></div>
+        </div>
+      </div>
+
+      <div class="hero-scene-wrap reveal-fade" data-delay="2">
+        <canvas id="heroScene" aria-hidden="true"></canvas>
+        <div class="scene-fallback" id="sceneFallback" hidden>
+          <div class="fb-card fb-card--store">Storefront</div>
+          <div class="fb-card fb-card--cart">Cart · 3 items</div>
+          <div class="fb-card fb-card--chart">Revenue ↑ 128%</div>
+        </div>
+
+        <div class="hero-photo">
+          <div class="hero-photo-frame">
+            <img src="./assets/img/muhammad-hassan.jpg" alt="Portrait of Muhammad Hassan" width="340" height="340" loading="eager">
+          </div>
+          <div class="hero-photo-badge"><span class="dot"></span>Available for Projects</div>
+        </div>
+
+        <div class="hud-card hud-card--top" id="hudRevenue" data-tilt-soft>
+          <span class="hud-label">Revenue this month</span>
+          <span class="hud-value" data-counter data-target="128" data-suffix="%">0%</span>
+          <span class="hud-sub">↑ vs. last month</span>
+        </div>
+        <div class="hud-card hud-card--bottom" id="hudCart" data-tilt-soft>
+          <span class="hud-label">Store live</span>
+          <span class="hud-value">Shopify</span>
+          <span class="hud-dot"></span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-cue" aria-hidden="true"><span></span>Scroll</div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="section-inner about-grid">
+      <div class="about-head">
+        <p class="eyebrow reveal-up">ABOUT</p>
+        <h2 class="section-title reveal-up">Turning E-commerce Ideas<br>Into Real Businesses.</h2>
+      </div>
+      <div class="about-body">
+        <p class="reveal-up">
+          I'm Muhammad Hassan, an e-commerce specialist and Shopify expert. I work at the
+          intersection of store design, product research and performance marketing — the three
+          things that actually decide whether an online store makes money or just looks good.
+        </p>
+        <p class="reveal-up">
+          My process starts with research: finding products with real demand, checking the
+          competition and validating profit potential before a single page gets designed. From
+          there I build premium, conversion-focused Shopify stores, wire up analytics that
+          matter, and run the Meta, TikTok and Google campaigns that bring the right traffic in.
+        </p>
+        <p class="reveal-up">
+          Every decision — copy, layout, checkout flow, ad creative — is judged by one thing:
+          does it move someone closer to buying. That's the strategy-first, data-driven approach
+          I bring to every brand I work with.
+        </p>
+
+        <div class="stat-grid reveal-up">
+          <div class="stat-card" data-tilt-soft>
+            <span class="stat-value" data-counter data-target="50" data-suffix="+">0+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-card" data-tilt-soft>
+            <span class="stat-value" data-counter data-target="10" data-suffix="+">0+</span>
+            <span class="stat-label">E-commerce Skills</span>
+          </div>
+          <div class="stat-card" data-tilt-soft>
+            <span class="stat-value" data-counter data-target="100" data-suffix="%">0%</span>
+            <span class="stat-label">Growth Focused</span>
+          </div>
+        </div>
+        <p class="stat-note">Figures above are placeholders — edit them in <code>index.html</code> to reflect your real numbers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section services" id="services">
+    <div class="section-inner">
+      <div class="section-head">
+        <p class="eyebrow reveal-up">SERVICES</p>
+        <h2 class="section-title reveal-up">Everything Your E-commerce<br>Brand Needs.</h2>
+      </div>
+
+      <div class="tilt-grid">
+        <article class="tilt-card reveal-up" data-tilt>
+          <div class="tilt-card-inner">
+            <span class="tilt-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M8 14h32l-3 22a4 4 0 0 1-4 3.5H15a4 4 0 0 1-4-3.5L8 14Z"/><path d="M16 14a8 8 0 0 1 16 0"/></svg>
+            </span>
+            <h3>Shopify Store Design</h3>
+            <p>Premium, responsive and conversion-focused Shopify stores.</p>
+          </div>
+        </article>
+
+        <article class="tilt-card reveal-up" data-tilt>
+          <div class="tilt-card-inner">
+            <span class="tilt-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="15"/><path d="M17 24l5 5 9-11"/></svg>
+            </span>
+            <h3>Winning Product Research</h3>
+            <p>Research products based on demand, competition, trends and profit potential.</p>
+          </div>
+        </article>
+
+        <article class="tilt-card reveal-up" data-tilt>
+          <div class="tilt-card-inner">
+            <span class="tilt-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M6 38V18M17 38V10M28 38V22M39 38V15"/></svg>
+            </span>
+            <h3>E-commerce Marketing</h3>
+            <p>Meta Ads, TikTok Ads, Google Ads, organic marketing and social media.</p>
+          </div>
+        </article>
+
+        <article class="tilt-card reveal-up" data-tilt>
+          <div class="tilt-card-inner">
+            <span class="tilt-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M6 24a18 18 0 1 1 6 13.4"/><path d="M6 30v-7h7"/></svg>
+            </span>
+            <h3>Conversion Optimization</h3>
+            <p>Improve product pages, CTAs, trust elements and customer journeys.</p>
+          </div>
+        </article>
+
+        <article class="tilt-card reveal-up" data-tilt>
+          <div class="tilt-card-inner">
+            <span class="tilt-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="32" rx="6"/><path d="M16 24h16M24 16v16"/></svg>
+            </span>
+            <h3>E-commerce Branding</h3>
+            <p>Create consistent brand identity and premium product presentation.</p>
+          </div>
+        </article>
+
+        <article class="tilt-card reveal-up" data-tilt>
+          <div class="tilt-card-inner">
+            <span class="tilt-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M6 40 18 24l8 8 16-20"/><path d="M34 12h8v8"/></svg>
+            </span>
+            <h3>Growth Strategy</h3>
+            <p>Build strategies for acquisition, retention, upselling and scaling.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section skills" id="skills">
+    <div class="section-inner">
+      <div class="section-head">
+        <p class="eyebrow reveal-up">SKILLS</p>
+        <h2 class="section-title reveal-up">One Toolkit. Every Stage<br>Of The Store.</h2>
+      </div>
+
+      <div class="skill-cloud-wrap reveal-fade">
+        <div class="skill-cloud" id="skillCloud">
+          <div class="skill-core">
+            <svg viewBox="0 0 48 48"><path d="M8 14h32l-3 22a4 4 0 0 1-4 3.5H15a4 4 0 0 1-4-3.5L8 14Z"/><path d="M16 14a8 8 0 0 1 16 0"/></svg>
+          </div>
+          <div class="skill-badges" id="skillBadges"></div>
+        </div>
+        <p class="skill-hint">Drag to rotate</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="section process" id="process">
+    <div class="section-inner">
+      <div class="section-head">
+        <p class="eyebrow reveal-up">PROCESS</p>
+        <h2 class="section-title reveal-up">From Product Idea To<br>Profitable Store.</h2>
+      </div>
+
+      <div class="process-track">
+        <div class="process-line" aria-hidden="true"><span class="process-line-fill" id="processFill"></span></div>
+
+        <div class="process-step reveal-up">
+          <span class="step-index">01</span>
+          <h3>Research</h3>
+          <p>Find market opportunities.</p>
+        </div>
+        <div class="process-step reveal-up">
+          <span class="step-index">02</span>
+          <h3>Product Selection</h3>
+          <p>Validate promising products.</p>
+        </div>
+        <div class="process-step reveal-up">
+          <span class="step-index">03</span>
+          <h3>Store Building</h3>
+          <p>Build a premium Shopify store.</p>
+        </div>
+        <div class="process-step reveal-up">
+          <span class="step-index">04</span>
+          <h3>Conversion</h3>
+          <p>Optimize the customer journey.</p>
+        </div>
+        <div class="process-step reveal-up">
+          <span class="step-index">05</span>
+          <h3>Marketing</h3>
+          <p>Drive targeted traffic.</p>
+        </div>
+        <div class="process-step reveal-up">
+          <span class="step-index">06</span>
+          <h3>Scale</h3>
+          <p>Analyze data and grow what works.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section class="section portfolio" id="work">
+    <div class="section-inner">
+      <div class="section-head">
+        <p class="eyebrow reveal-up">SELECTED WORK</p>
+        <h2 class="section-title reveal-up">Selected Work</h2>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="port-card reveal-up" data-case="fashion" data-tilt-soft tabindex="0" role="button" aria-haspopup="dialog">
+          <span class="port-tag">CONCEPT PROJECT</span>
+          <div class="port-visual port-visual--fashion" aria-hidden="true"></div>
+          <div class="port-meta">
+            <h3>Fashion Store</h3>
+            <p>Shopify Store Design</p>
+          </div>
+        </article>
+
+        <article class="port-card reveal-up" data-case="beauty" data-tilt-soft tabindex="0" role="button" aria-haspopup="dialog">
+          <span class="port-tag">CONCEPT PROJECT</span>
+          <div class="port-visual port-visual--beauty" aria-hidden="true"></div>
+          <div class="port-meta">
+            <h3>Beauty Brand</h3>
+            <p>Brand + E-commerce Design</p>
+          </div>
+        </article>
+
+        <article class="port-card reveal-up" data-case="gadget" data-tilt-soft tabindex="0" role="button" aria-haspopup="dialog">
+          <span class="port-tag">CONCEPT PROJECT</span>
+          <div class="port-visual port-visual--gadget" aria-hidden="true"></div>
+          <div class="port-meta">
+            <h3>Gadget Store</h3>
+            <p>Product Research + Shopify</p>
+          </div>
+        </article>
+
+        <article class="port-card reveal-up" data-case="fitness" data-tilt-soft tabindex="0" role="button" aria-haspopup="dialog">
+          <span class="port-tag">CONCEPT PROJECT</span>
+          <div class="port-visual port-visual--fitness" aria-hidden="true"></div>
+          <div class="port-meta">
+            <h3>Fitness Brand</h3>
+            <p>Store + Marketing Strategy</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY ============ -->
+  <section class="section why">
+    <div class="section-inner">
+      <div class="section-head">
+        <p class="eyebrow reveal-up">WHY MUHAMMAD HASSAN</p>
+        <h2 class="section-title reveal-up">More Than Just A Store.</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal-up" data-tilt-soft>
+          <span class="why-index">01</span>
+          <h3>Strategy First</h3>
+          <p>Every decision supports a business objective.</p>
+        </div>
+        <div class="why-card reveal-up" data-tilt-soft>
+          <span class="why-index">02</span>
+          <h3>Conversion Focused</h3>
+          <p>Design experiences that encourage action.</p>
+        </div>
+        <div class="why-card reveal-up" data-tilt-soft>
+          <span class="why-index">03</span>
+          <h3>Data Driven</h3>
+          <p>Use research and analytics instead of guessing.</p>
+        </div>
+        <div class="why-card reveal-up" data-tilt-soft>
+          <span class="why-index">04</span>
+          <h3>Growth Mindset</h3>
+          <p>Build systems designed to evolve and scale.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section testimonials">
+    <div class="section-inner">
+      <div class="section-head">
+        <p class="eyebrow reveal-up">TESTIMONIALS</p>
+        <h2 class="section-title reveal-up">Sample Testimonials</h2>
+        <p class="section-note reveal-up">Placeholders below — replace with real client feedback once available.</p>
+      </div>
+
+      <div class="testi-slider reveal-fade">
+        <div class="testi-track" id="testiTrack">
+          <blockquote class="testi-slide">
+            <p>“Sample Testimonial — swap this for a real quote about the store build, the
+            product launch, or the results your client saw.”</p>
+            <footer>Sample Client · Placeholder</footer>
+          </blockquote>
+          <blockquote class="testi-slide">
+            <p>“Sample Testimonial — this space is reserved for genuine feedback once you
+            have a client willing to share it.”</p>
+            <footer>Sample Client · Placeholder</footer>
+          </blockquote>
+          <blockquote class="testi-slide">
+            <p>“Sample Testimonial — keep it short, specific, and honest when you replace
+            this text with a real one.”</p>
+            <footer>Sample Client · Placeholder</footer>
+          </blockquote>
+        </div>
+        <div class="testi-dots" id="testiDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="section-inner contact-grid">
+      <div class="contact-copy">
+        <p class="eyebrow reveal-up">CONTACT</p>
+        <h2 class="section-title reveal-up">Have An E-commerce Idea?</h2>
+        <p class="reveal-up">Let's turn your idea into a store people want to buy from.</p>
+
+        <div class="social-row reveal-up">
+          <a href="https://instagram.com/yourusername" class="social-link magnetic" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://linkedin.com/in/yourusername" class="social-link magnetic" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/yourusername" class="social-link magnetic" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:you@example.com" class="social-link magnetic">Email</a>
+        </div>
+      </div>
+
+      <form class="contact-form reveal-up" id="contactForm" action="https://formspree.io/f/mdenwnjl" method="POST" data-reveal>
+        <!--
+          FORM CONFIG — read me:
+          This site has no backend, so the form posts to Formspree (free, static-friendly).
+          1. Create a free form at https://formspree.io
+          2. Replace "yourFormID" in the action="" attribute above with your real ID.
+          3. Or delete the action attribute entirely to fall back to a mailto: link —
+             see the JS comment in assets/js/script.js (initContactForm) for details.
+        -->
+        <div class="field-row">
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input type="text" id="f-name" name="name" required>
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input type="email" id="f-email" name="email" required>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-brand">Business / Brand</label>
+            <input type="text" id="f-brand" name="brand">
+          </div>
+          <div class="field">
+            <label for="f-service">Service Needed</label>
+            <select id="f-service" name="service">
+              <option>Shopify Store Design</option>
+              <option>Winning Product Research</option>
+              <option>E-commerce Marketing</option>
+              <option>Conversion Optimization</option>
+              <option>E-commerce Branding</option>
+              <option>Growth Strategy</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-budget">Budget</label>
+          <select id="f-budget" name="budget">
+            <option>Under 1,000 PKR</option>
+            <option>1,000 – 3,000 PKR</option>
+            <option>3,000 – 10,000 PKR</option>
+            <option>10,000 PKR+</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-message">Message</label>
+          <textarea id="f-message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary magnetic full"><span>Let's Build Something</span></button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="section-inner footer-inner">
+    <div class="footer-brand">
+      <span class="logo-mark">MH</span>
+      <div>
+        <strong>Muhammad Hassan</strong>
+        <span>E-commerce Specialist • Shopify Expert</span>
+      </div>
+    </div>
+    <nav class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="section-inner footer-bottom">
+    <p>© 2026 Muhammad Hassan. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ============ CASE STUDY MODAL ============ -->
+<div class="case-modal" id="caseModal" aria-hidden="true">
+  <div class="case-modal-backdrop" data-close></div>
+  <div class="case-modal-panel" role="dialog" aria-modal="true" aria-labelledby="caseTitle">
+    <button class="case-close" data-close aria-label="Close case study">✕</button>
+    <span class="port-tag">CONCEPT PROJECT</span>
+    <h3 id="caseTitle"></h3>
+    <div class="case-body">
+      <div class="case-row"><span>Challenge</span><p id="caseChallenge"></p></div>
+      <div class="case-row"><span>Strategy</span><p id="caseStrategy"></p></div>
+      <div class="case-row"><span>Product</span><p id="caseProduct"></p></div>
+      <div class="case-row"><span>Store Design</span><p id="caseStore"></p></div>
+      <div class="case-row"><span>Marketing</span><p id="caseMarketing"></p></div>
+      <div class="case-row"><span>Results</span><p>[ADD RESULT]</p></div>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="./assets/js/script.js"></script>
+</body>
+</html>
